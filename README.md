@@ -1,0 +1,1 @@
+# hakodate-aomori-2027
